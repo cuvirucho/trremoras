@@ -23,7 +23,7 @@ const OPTIONS = [
     title: "Long wraps",
     description:
       "Disfruta algo delicioso  sorprendete con una nueva experiencia de sabor!",
-    href: "https://example.com/descubre",
+    href: "https://longwraps.netlify.app",
     imagefodo:
       "https://res.cloudinary.com/db8e98ggo/image/upload/v1793133700/Usa_la_imagen_adjunta_como_referencia_maestra_del_personaje_y_desarrolla_una_identidad_gr%C3%A1fica_comercial_completa_para_una_marca_de_comida._El_objetivo_es_crear_una_marca_gastron%C3%B3mica_atractiva_m_9_l4omfk.png",
   },
